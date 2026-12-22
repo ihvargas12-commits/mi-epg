@@ -63,6 +63,24 @@ def region_rank(item, playlist_name=""):
         return 12
     return 20
 
+def match_score(a, b):
+    if not a or not b:
+        return 0.0
+    # Numeric channel labels (ESPN 1 vs ESPN 2, Canal 5 vs Canal 6) must agree.
+    na = re.findall(r"\\d+", a)
+    nb = re.findall(r"\\d+", b)
+    if na and nb and na != nb:
+        return 0.0
+    if a == b:
+        return 1.0
+    ratio = difflib.SequenceMatcher(None, a, b).ratio()
+    shorter, longer = sorted((a, b), key=len)
+    containment = len(shorter) / len(longer) if shorter and shorter in longer else 0.0
+    ta, tb = set(re.findall(r"[a-z]+|\\d+", a)), set(re.findall(r"[a-z]+|\\d+", b))
+    overlap = len(ta & tb) / max(1, len(ta | tb))
+    # Favor complete brand/name tokens over a raw character-only similarity.
+    return max(ratio, containment * 0.94, overlap * 0.92)
+
 def main():
     raw = urllib.request.urlopen(DB_URL, timeout=45).read()
     source_root = ET.fromstring(raw)
@@ -99,12 +117,13 @@ def main():
             if exact:
                 chosen = sorted(exact, key=lambda x: region_rank(x, display))[0]
             else:
-                scored = [(difflib.SequenceMatcher(None, wanted, x["norm"]).ratio(), x) for x in source]
-                scored = [x for x in scored if x[0] >= 0.78]
+                scored = [(match_score(wanted, x["norm"]), x) for x in source]
+                scored = [x for x in scored if x[0] >= 0.62]
                 if scored:
                     best_score = max(x[0] for x in scored)
-                    candidates = [x[1] for x in scored if x[0] >= best_score - 0.02]
-                    chosen = sorted(candidates, key=lambda x: region_rank(x, display))[0]
+                    candidates = [x[1] for x in scored if x[0] >= best_score - 0.035]
+                    # Prefer a close regional edition, then the most specific/longest source name.
+                    chosen = sorted(candidates, key=lambda x: (region_rank(x, display), -len(x["norm"])))[0]
 
         record = {
             "source_id": chosen["site_id"] if chosen else None,
