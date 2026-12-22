@@ -1,0 +1,61 @@
+name: Actualizar EPG desde GatoTV
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 8 * * *"
+  push:
+    paths:
+      - "channels.json.zlib.b64"
+      - "scripts/**"
+      - ".github/workflows/update-epg.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-epg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Construir canales coincidentes con GatoTV
+        run: python scripts/build_channels.py
+
+      - name: Descargar motor XMLTV
+        run: git clone --depth 1 https://github.com/iptv-org/epg.git epg-engine
+
+      - name: Instalar dependencias del motor
+        working-directory: epg-engine
+        run: npm ci
+
+      - name: Obtener programación de GatoTV
+        working-directory: epg-engine
+        run: npm run grab -- --channels=../gatotv.channels.xml --output=../guide-source.xml --days=2 --maxConnections=3
+
+      - name: Adaptar IDs a la lista IPTV
+        run: python scripts/remap_epg.py
+
+      - name: Publicar actualización
+        run: |
+          rm -rf epg-engine gatotv.channels.xml gatotv.mapping.json guide-source.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg.xml
+          if git diff --cached --quiet; then
+            echo "La EPG no tuvo cambios."
+          else
+            git commit -m "Actualizar EPG desde GatoTV"
+            git push
+          fi
