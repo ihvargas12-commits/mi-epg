@@ -20,7 +20,8 @@ def norm(value):
     value = re.sub(r"^canal\s+", "", value)
     value = re.sub(r"\s*\([^)]*\)\s*$", "", value)
     value = re.sub(r"\b(hd|uhd|4k|sd|fhd|latinoamerica|latino|panregional|centroamerica|mexico|mx|sur|norte|este|oeste)\b", " ", value)
-    value = re.sub(r"\\b(de|del|la|el)\\b", " ", value)\n    value = re.sub(r"[^a-z0-9]+", "", value)
+    value = re.sub(r"\\b(de|del|la|el)\\b", " ", value)
+    value = re.sub(r"[^a-z0-9]+", "", value)
     aliases = {
         "premiere": "premier",
         "discoveryhh": "discoveryhomehealth",
