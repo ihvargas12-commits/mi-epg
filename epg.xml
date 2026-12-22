@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Estructura XMLTV provisional. Contiene la lista de canales, pero no horarios ni programas. -->
+<tv generator-info-name="mi-epg" generator-info-url="https://github.com/ihvargas12-commits/mi-epg">
+  <channel id="axn-hd"><display-name>AXN HD</display-name></channel>
+</tv>
