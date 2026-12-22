@@ -15,7 +15,7 @@ DB_URL = "https://raw.githubusercontent.com/iptv-org/epg/master/sites/gatotv.com
 def norm(value):
     value = unicodedata.normalize("NFKD", value or "")
     value = "".join(c for c in value if not unicodedata.combining(c)).lower()
-    value = re.sub(r"^\s*\d+\s+", "", value)
+    value = re.sub(r"^\s*\d+[_\s-]+", "", value)
     value = re.sub(r"_[a-z0-9]{3,}$", "", value)
     value = re.sub(r"^canal\s+", "", value)
     value = re.sub(r"\s*\([^)]*\)\s*$", "", value)
