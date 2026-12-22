@@ -57,11 +57,11 @@ jobs:
           rm -rf epg-engine gatotv.channels.xml gatotv.mapping.json guide-source.xml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main
           git add epg.xml
           if git diff --cached --quiet; then
             echo "La EPG no tuvo cambios."
           else
             git commit -m "Actualizar EPG desde GatoTV"
+            git pull --rebase origin main
             git push
           fi
