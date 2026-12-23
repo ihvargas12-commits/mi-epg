@@ -109,7 +109,7 @@ def main():
     for item in channels:
         old = existing.get(item["id"], {})
         display = old.get("display") or item["name"]
-        epg_id = old.get("id") or (norm(display) or "channel") + "." + item["id"]
+        number_prefix = re.match(r"^\\s*(\\d+)[_\\s-]+", display)\n        base_id = norm(display) or "channel"\n        epg_id = (number_prefix.group(1) + " " if number_prefix else "") + base_id + "." + item["id"]
         wanted = norm(display)
         chosen = None
         if wanted:
