@@ -997,4 +997,162 @@
   <channel id="tcm.ixp">
     <display-name>TCM-IXP</display-name>
   </channel>
-  <channel id="td.2.hd.cr">
+  <channel id="td.2.hd.cr">    <display-name>TD+2 HD CR</display-name>
+  </channel>
+  <channel id="td.hd.cr">
+    <display-name>TD+HD CR</display-name>
+  </channel>
+  <channel id="telecadena.ixp">
+    <display-name>TELECADENA-IXP</display-name>
+  </channel>
+  <channel id="teleceiba.ixp">
+    <display-name>TELECEIBA-IXP</display-name>
+  </channel>
+  <channel id="telehit">
+    <display-name>TELEHIT</display-name>
+  </channel>
+  <channel id="telehit.musica">
+    <display-name>TELEHIT MUSICA</display-name>
+  </channel>
+  <channel id="telemundo.miami.ixp">
+    <display-name>TELEMUNDO MIAMI-IXP</display-name>
+  </channel>
+  <channel id="telemundo.ixp">
+    <display-name>TELEMUNDO-IXP</display-name>
+  </channel>
+  <channel id="telesur.ixp">
+    <display-name>TELESUR-IXP</display-name>
+  </channel>
+  <channel id="teletica">
+    <display-name>TELETICA</display-name>
+  </channel>
+  <channel id="tennis.tv">
+    <display-name>TENNIS TV</display-name>
+  </channel>
+  <channel id="tlc.ixp">
+    <display-name>TLC-IXP</display-name>
+  </channel>
+  <channel id="tlnovelas.ixp">
+    <display-name>TLNOVELAS-IXP</display-name>
+  </channel>
+  <channel id="tnt.hd">
+    <display-name>TNT HD</display-name>
+  </channel>
+  <channel id="tnt.novelas.ixp">
+    <display-name>TNT NOVELAS-IXP</display-name>
+  </channel>
+  <channel id="tnt.series.ixp">
+    <display-name>TNT SERIES-IXP</display-name>
+  </channel>
+  <channel id="tnt.series.hd">
+    <display-name>TNT Series HD</display-name>
+  </channel>
+  <channel id="tnt.ixp">
+    <display-name>TNT-IXP</display-name>
+  </channel>
+  <channel id="tooncast.ixp">
+    <display-name>TOONCAST-IXP</display-name>
+  </channel>
+  <channel id="tsi.ixp">
+    <display-name>TSI-IXP</display-name>
+  </channel>
+  <channel id="tudn.ixp">
+    <display-name>TUDN-IXP</display-name>
+  </channel>
+  <channel id="turbo.ixp">
+    <display-name>TURBO-IXP</display-name>
+  </channel>
+  <channel id="tv.agro">
+    <display-name>TV AGRO</display-name>
+  </channel>
+  <channel id="tvchile">
+    <display-name>TVChile</display-name>
+  </channel>
+  <channel id="tve">
+    <display-name>TVE</display-name>
+  </channel>
+  <channel id="esa.6">
+    <display-name>ESA</display-name>
+  </channel>
+  <channel id="tyc.deportes">
+    <display-name>TYC DEPORTES</display-name>
+  </channel>
+  <channel id="rd.3">
+    <display-name>RD</display-name>
+  </channel>
+  <channel id="telemundo.hd">
+    <display-name>Telemundo HD</display-name>
+  </channel>
+  <channel id="telemundo.mundial">
+    <display-name>Telemundo-Mundial</display-name>
+  </channel>
+  <channel id="televida.rd">
+    <display-name>Televida RD</display-name>
+  </channel>
+  <channel id="tigo.sports.hd">
+    <display-name>Tigo Sports HD</display-name>
+  </channel>
+  <channel id="une.tv.ixp">
+    <display-name>UNE TV-IXP</display-name>
+  </channel>
+  <channel id="unicable.ixp">
+    <display-name>UNICABLE-IXP</display-name>
+  </channel>
+  <channel id="universal">
+    <display-name>UNIVERSAL</display-name>
+  </channel>
+  <channel id="universal.cinema.este.hd">
+    <display-name>UNIVERSAL CINEMA ESTE HD</display-name>
+  </channel>
+  <channel id="universal.comedy.ixp">
+    <display-name>UNIVERSAL COMEDY-IXP</display-name>
+  </channel>
+  <channel id="universal.crime.ixp">
+    <display-name>UNIVERSAL CRIME-IXP</display-name>
+  </channel>
+  <channel id="universal.ez.net">
+    <display-name>UNIVERSAL EZ-NET</display-name>
+  </channel>
+  <channel id="universal.premier.2.ixp">
+    <display-name>UNIVERSAL PREMIER 2-IXP</display-name>
+  </channel>
+  <channel id="universal.premier.ixp">
+    <display-name>UNIVERSAL PREMIER-IXP</display-name>
+  </channel>
+  <channel id="universal.reality.ixp">
+    <display-name>UNIVERSAL REALITY-IXP</display-name>
+  </channel>
+  <channel id="univision.ixp">
+    <display-name>UNIVISION-IXP</display-name>
+  </channel>
+  <channel id="usa.channel.ixp">
+    <display-name>USA CHANNEL-IXP</display-name>
+  </channel>
+  <channel id="usa.channel.ixp.clone">
+    <display-name>USA CHANNEL-IXP (clone)</display-name>
+  </channel>
+  <channel id="venus">
+    <display-name>VENUS</display-name>
+  </channel>
+  <channel id="video.rola">
+    <display-name>VIDEO ROLA</display-name>
+  </channel>
+  <channel id="video.rola.ixp">
+    <display-name>VIDEO ROLA-IXP</display-name>
+  </channel>
+  <channel id="warner.ixp">
+    <display-name>WARNER-IXP</display-name>
+  </channel>
+  <channel id="zoomoo">
+    <display-name>ZooMoo</display-name>
+  </channel>
+  <channel id="cine.mexicano.sat">
+    <display-name>cine mexicano sat</display-name>
+  </channel>
+  <channel id="deportes.tvc.sat">
+    <display-name>deportes tvc sat</display-name>
+  </channel>
+  <channel id="unicable.sat">
+    <display-name>unicable sat</display-name>
+  </channel>
+</tv>
