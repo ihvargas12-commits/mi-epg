@@ -94,6 +94,15 @@ def main():
     packed = (ROOT / "channels.json.zlib.b64").read_text(encoding="utf-8").strip()
     channels = json.loads(zlib.decompress(base64.b64decode(packed)).decode("utf-8"))
     old_epg = ET.parse(ROOT / "epg.xml").getroot()
+    playlist_root = ET.parse(ROOT / "playlist_channels.xml").getroot()
+    playlist_names = {}
+    for node in playlist_root.findall("channel"):
+        original_id = node.get("id", "")
+        original_name = next((x.text for x in node.findall("display-name") if x.text), "")
+        for item in channels:
+            if original_id.endswith("." + item["id"]) or original_id == item["id"]:
+                playlist_names[item["id"]] = original_name
+                break
     existing = {}
     for node in old_epg.findall("channel"):
         display = next((x.text for x in node.findall("display-name") if x.text), "")
@@ -108,7 +117,7 @@ def main():
     unmatched = []
     for item in channels:
         old = existing.get(item["id"], {})
-        display = old.get("display") or item["name"]
+        display = playlist_names.get(item["id"]) or old.get("display") or item["name"]
         number_prefix = re.match(r"^\s*(\d+)[_\s-]+", display)
         base_id = norm(display) or "channel"
         epg_id = (number_prefix.group(1) + " " if number_prefix else "") + base_id + "." + item["id"]
