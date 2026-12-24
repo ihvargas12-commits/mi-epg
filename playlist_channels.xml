@@ -1,0 +1,1000 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Estructura XMLTV generada desde los 385 canales de playlist.xspf. No contiene programas/horarios; falta asociar una fuente EPG. -->
+<tv generator-info-name="mi-epg" generator-info-url="https://github.com/ihvargas12-commits/mi-epg">
+  <channel id="1.axn.hd.a0uq">
+    <display-name>1 AXN HD_a0uq</display-name>
+  </channel>
+  <channel id="1.cine.canal.a07y">
+    <display-name>1 CINE CANAL_a07y</display-name>
+  </channel>
+  <channel id="1.cine.latino.a07u">
+    <display-name>1 CINE LATINO_a07u</display-name>
+  </channel>
+  <channel id="1.cinemax.a07v">
+    <display-name>1 CineMax_a07v</display-name>
+  </channel>
+  <channel id="1.concert.channel.a07q">
+    <display-name>1 Concert Channel_a07q</display-name>
+  </channel>
+  <channel id="1.discovery.home.health.a151">
+    <display-name>1 Discovery Home &amp; Health_a151</display-name>
+  </channel>
+  <channel id="1.discovery.kids.a07g">
+    <display-name>1 Discovery Kids_a07g</display-name>
+  </channel>
+  <channel id="1.discovery.turbo.a07k">
+    <display-name>1 Discovery Turbo_a07k</display-name>
+  </channel>
+  <channel id="1.disney.a07i">
+    <display-name>1 Disney_a07i</display-name>
+  </channel>
+  <channel id="1.espn.5.hd.a0uh">
+    <display-name>1 ESPN 5  HD_a0uh</display-name>
+  </channel>
+  <channel id="1.id.a07m">
+    <display-name>1 ID_a07m</display-name>
+  </channel>
+  <channel id="1.la.voz.de.maria.a07n">
+    <display-name>1 La voz de Maria_a07n</display-name>
+  </channel>
+  <channel id="1.multipremier.a07t">
+    <display-name>1 Multipremier_a07t</display-name>
+  </channel>
+  <channel id="1.rhema.tv.a154">
+    <display-name>1 RHEMA TV_a154</display-name>
+  </channel>
+  <channel id="1.space.hd.a0ur">
+    <display-name>1 SPACE HD_a0ur</display-name>
+  </channel>
+  <channel id="1.star.channel.a07j">
+    <display-name>1 STAR CHANNEL_a07j</display-name>
+  </channel>
+  <channel id="1.studio.universal.a07w">
+    <display-name>1 Studio Universal_a07w</display-name>
+  </channel>
+  <channel id="1.une.tv.hnd.a153">
+    <display-name>1 UNE TV HND_a153</display-name>
+  </channel>
+  <channel id="1.universal.a07r">
+    <display-name>1 Universal_a07r</display-name>
+  </channel>
+  <channel id="13.sinart">
+    <display-name>13-Sinart</display-name>
+  </channel>
+  <channel id="2.atres.series.a013">
+    <display-name>2 Atres Series_a013</display-name>
+  </channel>
+  <channel id="2.baby.tv.a086">
+    <display-name>2 Baby TV_a086</display-name>
+  </channel>
+  <channel id="2.cnn.internacional.a08c">
+    <display-name>2 CNN Internacional_a08c</display-name>
+  </channel>
+  <channel id="2.canal.8.tnh.hn.a0r9">
+    <display-name>2 Canal 8 TNH HN_a0r9</display-name>
+  </channel>
+  <channel id="2.discovery.civilization.a088">
+    <display-name>2 Discovery Civilization_a088</display-name>
+  </channel>
+  <channel id="2.discovery.kids.hd.a0us">
+    <display-name>2 Discovery Kids HD_a0us</display-name>
+  </channel>
+  <channel id="2.discovery.science.a089">
+    <display-name>2 Discovery Science_a089</display-name>
+  </channel>
+  <channel id="2.golden.premiere.2.hd.a0oc">
+    <display-name>2 Golden Premiere 2 HD_a0oc</display-name>
+  </channel>
+  <channel id="2.golden.premiere.hd.a0ob">
+    <display-name>2 Golden Premiere HD_a0ob</display-name>
+  </channel>
+  <channel id="2.hola.tv.a08a">
+    <display-name>2 Hola!TV_a08a</display-name>
+  </channel>
+  <channel id="2.home.garden.latino.a15a">
+    <display-name>2 Home Garden Latino_a15a</display-name>
+  </channel>
+  <channel id="2.mas.chic.a087">
+    <display-name>2 Mas Chic_a087</display-name>
+  </channel>
+  <channel id="3.a.e.a08m">
+    <display-name>3 A&amp;E_a08m</display-name>
+  </channel>
+  <channel id="3.animal.planet.a08p">
+    <display-name>3 Animal Planet_a08p</display-name>
+  </channel>
+  <channel id="3.azmundo.a08i">
+    <display-name>3 Azmundo_a08i</display-name>
+  </channel>
+  <channel id="3.cinecanal.hd.a0bw">
+    <display-name>3 CINECANAL HD_a0bw</display-name>
+  </channel>
+  <channel id="3.discovery.channel.a08o">
+    <display-name>3 Discovery Channel_a08o</display-name>
+  </channel>
+  <channel id="3.disney.xd.tooncast.a08h">
+    <display-name>3 Disney XD (Tooncast)_a08h</display-name>
+  </channel>
+  <channel id="3.e.a08l">
+    <display-name>3 E!_a08l</display-name>
+  </channel>
+  <channel id="3.espn.2.a0u2">
+    <display-name>3 ESPN 2._a0u2</display-name>
+  </channel>
+  <channel id="3.espn.4k.a0u1">
+    <display-name>3 ESPN. 4K_a0u1</display-name>
+  </channel>
+  <channel id="3.espn2.a08s">
+    <display-name>3 ESPN2_a08s</display-name>
+  </channel>
+  <channel id="3.espn.a08t">
+    <display-name>3 ESPN_a08t</display-name>
+  </channel>
+  <channel id="3.exa.tv.a08u">
+    <display-name>3 Exa TV_a08u</display-name>
+  </channel>
+  <channel id="3.history.channel.a08q">
+    <display-name>3 History Channel_a08q</display-name>
+  </channel>
+  <channel id="3.sony.chanel.a08j">
+    <display-name>3 SONY CHANEL_a08j</display-name>
+  </channel>
+  <channel id="3.sony.hd.a0bv">
+    <display-name>3 SONY HD_a0bv</display-name>
+  </channel>
+  <channel id="3.star.channel.hd.a0bt">
+    <display-name>3 STAR CHANNEL HD_a0bt</display-name>
+  </channel>
+  <channel id="3.tlc.a08r">
+    <display-name>3 TLC_a08r</display-name>
+  </channel>
+  <channel id="3.warner.hd.a0bu">
+    <display-name>3 WARNER HD_a0bu</display-name>
+  </channel>
+  <channel id="3abn.ixp">
+    <display-name>3ABN-IXP</display-name>
+  </channel>
+  <channel id="3acine">
+    <display-name>3ACINE</display-name>
+  </channel>
+  <channel id="4.espn.3.a090">
+    <display-name>4 ESPN 3_a090</display-name>
+  </channel>
+  <channel id="4.espn.4.a0u0">
+    <display-name>4 ESPN 4._a0u0</display-name>
+  </channel>
+  <channel id="4.el.gourmet.a0iw">
+    <display-name>4 El Gourmet_a0iw</display-name>
+  </channel>
+  <channel id="4.fx.a0iu">
+    <display-name>4 FX_a0iu</display-name>
+  </channel>
+  <channel id="4.golden.a093">
+    <display-name>4 Golden_a093</display-name>
+  </channel>
+  <channel id="4.h2.a08y">
+    <display-name>4 H2_a08y</display-name>
+  </channel>
+  <channel id="4.htv.a0j1">
+    <display-name>4 HTV_a0j1</display-name>
+  </channel>
+  <channel id="4.rcn.novelas.a0iv">
+    <display-name>4 RCN Novelas_a0iv</display-name>
+  </channel>
+  <channel id="4.repretel">
+    <display-name>4 Repretel</display-name>
+  </channel>
+  <channel id="4.suyapa.tv.a0uv">
+    <display-name>4 SUYAPA TV_a0uv</display-name>
+  </channel>
+  <channel id="4.sembrador.a098">
+    <display-name>4 Sembrador_a098</display-name>
+  </channel>
+  <channel id="4.sun.channel.a0ix">
+    <display-name>4 Sun Channel_a0ix</display-name>
+  </channel>
+  <channel id="4.tcm.a094">
+    <display-name>4 TCM_a094</display-name>
+  </channel>
+  <channel id="extra.tv.42">
+    <display-name>Extra TV 42</display-name>
+  </channel>
+  <channel id="5.amc.a09t">
+    <display-name>5 AMC_a09t</display-name>
+  </channel>
+  <channel id="5.axn.a09r">
+    <display-name>5 AXN_a09r</display-name>
+  </channel>
+  <channel id="5.azcorazon.a09j">
+    <display-name>5 Azcorazon_a09j</display-name>
+  </channel>
+  <channel id="5.bbc.world.a0c4">
+    <display-name>5 BBC World_a0c4</display-name>
+  </channel>
+  <channel id="5.boomerang.a09d">
+    <display-name>5 Boomerang_a09d</display-name>
+  </channel>
+  <channel id="5.cnne.a0c3">
+    <display-name>5 CNNE_a0c3</display-name>
+  </channel>
+  <channel id="5.cartoon.network.a15u">
+    <display-name>5 Cartoon Network_a15u</display-name>
+  </channel>
+  <channel id="5.cartoonito.a0c0">
+    <display-name>5 Cartoonito_a0c0</display-name>
+  </channel>
+  <channel id="5.disney.jr.a09e">
+    <display-name>5 Disney JR_a09e</display-name>
+  </channel>
+  <channel id="5.espn.4.hd.a0uc">
+    <display-name>5 ESPN  4 HD_a0uc</display-name>
+  </channel>
+  <channel id="5.espn.6.a09o">
+    <display-name>5 ESPN 6_a09o</display-name>
+  </channel>
+  <channel id="5.ewtn.a09v">
+    <display-name>5 EWTN_a09v</display-name>
+  </channel>
+  <channel id="5.history.hd.a0c6">
+    <display-name>5 History HD_a0c6</display-name>
+  </channel>
+  <channel id="5.life.time.a09n">
+    <display-name>5 LIFE TIME_a09n</display-name>
+  </channel>
+  <channel id="5.national.geographic.a09m">
+    <display-name>5 National Geographic_a09m</display-name>
+  </channel>
+  <channel id="hon.a0rc">
+    <display-name>HON_a0rc</display-name>
+  </channel>
+  <channel id="5.rtn.hch.hon.a0rd">
+    <display-name>5 RTN HCH- HON_a0rd</display-name>
+  </channel>
+  <channel id="5.space.a09k">
+    <display-name>5 SPACE_a09k</display-name>
+  </channel>
+  <channel id="5.star.life.a09h">
+    <display-name>5 STAR LIFE_a09h</display-name>
+  </channel>
+  <channel id="5.tbn.enlace.a0c5">
+    <display-name>5 TBN Enlace_a0c5</display-name>
+  </channel>
+  <channel id="5.tnt.novelas.a0re">
+    <display-name>5 TNT Novelas_a0re</display-name>
+  </channel>
+  <channel id="5.tnt.series.a09l">
+    <display-name>5 TNT Series_a09l</display-name>
+  </channel>
+  <channel id="5.tnt.a09s">
+    <display-name>5 TNT_a09s</display-name>
+  </channel>
+  <channel id="5.telemundo.a09i">
+    <display-name>5 Telemundo_a09i</display-name>
+  </channel>
+  <channel id="5.tru.tv.a0c1">
+    <display-name>5 Tru TV_a0c1</display-name>
+  </channel>
+  <channel id="6.discovery.channel.hd.a0a4">
+    <display-name>6 Discovery Channel HD_a0a4</display-name>
+  </channel>
+  <channel id="6.discovery.id.hd.a0a9">
+    <display-name>6 Discovery ID HD_a0a9</display-name>
+  </channel>
+  <channel id="6.discovery.world.hd.a0a6">
+    <display-name>6 Discovery World HD_a0a6</display-name>
+  </channel>
+  <channel id="6.espn.2.hd.4k.a0ue">
+    <display-name>6 ESPN 2 HD 4k_a0ue</display-name>
+  </channel>
+  <channel id="6.espn.3.4k.a09x">
+    <display-name>6 ESPN 3  4k_a09x</display-name>
+  </channel>
+  <channel id="6.espn.6.4k.a0a0">
+    <display-name>6 ESPN 6  4k_a0a0</display-name>
+  </channel>
+  <channel id="6.espn.hd.4k.a0ud">
+    <display-name>6 ESPN HD 4k_a0ud</display-name>
+  </channel>
+  <channel id="6.nat.geo.hd.a0a1">
+    <display-name>6 Nat Geo HD_a0a1</display-name>
+  </channel>
+  <channel id="6.pasiones.hd.a0a7">
+    <display-name>6 Pasiones HD_a0a7</display-name>
+  </channel>
+  <channel id="6.star.comedy.hd.a0aa">
+    <display-name>6 STAR COMEDY HD_a0aa</display-name>
+  </channel>
+  <channel id="6.tnt.series.hd.a0a3">
+    <display-name>6 TNT Series HD_a0a3</display-name>
+  </channel>
+  <channel id="6.universal.cinema.hd.a0c9">
+    <display-name>6 UNIVERSAL CINEMA HD_a0c9</display-name>
+  </channel>
+  <channel id="6.univision.hd.a0o9">
+    <display-name>6 Univision HD_a0o9</display-name>
+  </channel>
+  <channel id="7.discovery.theather.hd.a0ad">
+    <display-name>7 DISCOVERY THEATHER HD_a0ad</display-name>
+  </channel>
+  <channel id="7.hola.tv.hd.a0cc">
+    <display-name>7 HOLA! TV HD_a0cc</display-name>
+  </channel>
+  <channel id="7.home.health.hd.a0ae">
+    <display-name>7 Home &amp; Health HD_a0ae</display-name>
+  </channel>
+  <channel id="7.tnt.hd.a0ac">
+    <display-name>7 TNT HD_a0ac</display-name>
+  </channel>
+  <channel id="7.tigo.sports.hd.a0ca">
+    <display-name>7 Tigo Sports HD_a0ca</display-name>
+  </channel>
+  <channel id="7.universal.comedy.hd.a0ci">
+    <display-name>7 UNIVERSAL COMEDY HD_a0ci</display-name>
+  </channel>
+  <channel id="7.universal.crime.hd.a0ch">
+    <display-name>7 UNIVERSAL CRIME HD_a0ch</display-name>
+  </channel>
+  <channel id="7.universal.premiere.hd.a15m">
+    <display-name>7 UNIVERSAL PREMIERE HD_a15m</display-name>
+  </channel>
+  <channel id="7.universal.premiere.o.hd.a0cf">
+    <display-name>7 UNIVERSAL PREMIERE O HD_a0cf</display-name>
+  </channel>
+  <channel id="7.universal.reality.hd.a0cg">
+    <display-name>7 UNIVERSAL REALITY HD_a0cg</display-name>
+  </channel>
+  <channel id="8.a.e.hd.a0aj">
+    <display-name>8 A&amp;E HD_a0aj</display-name>
+  </channel>
+  <channel id="8.amc.hd.a0cm">
+    <display-name>8 AMC HD_a0cm</display-name>
+  </channel>
+  <channel id="8.az.click.hd.a0cr">
+    <display-name>8 AZ click HD_a0cr</display-name>
+  </channel>
+  <channel id="8.animal.planet.hd.a0ah">
+    <display-name>8 Animal Planet HD_a0ah</display-name>
+  </channel>
+  <channel id="8.dhe.hd.a0cq">
+    <display-name>8 DHE HD_a0cq</display-name>
+  </channel>
+  <channel id="8.e.entertairment.hd.a0ai">
+    <display-name>8 E! Entertairment HD_a0ai</display-name>
+  </channel>
+  <channel id="8.europa.hd.a0co">
+    <display-name>8 Europa HD_a0co</display-name>
+  </channel>
+  <channel id="8.fx.hd.a0cn">
+    <display-name>8 FX HD_a0cn</display-name>
+  </channel>
+  <channel id="8.film.arts.hd.a0cl">
+    <display-name>8 Film &amp; arts HD_a0cl</display-name>
+  </channel>
+  <channel id="8.golf.channel.hd.a0ct">
+    <display-name>8 Golf Channel HD_a0ct</display-name>
+  </channel>
+  <channel id="8.sony.movies.hd.a0cp">
+    <display-name>8 Sony Movies HD_a0cp</display-name>
+  </channel>
+  <channel id="8.star.tve.hd.a0cs">
+    <display-name>8 Star TVE HD_a0cs</display-name>
+  </channel>
+  <channel id="8.telemundo.hd.a0ak">
+    <display-name>8 Telemundo HD_a0ak</display-name>
+  </channel>
+  <channel id="a.e">
+    <display-name>A&amp;E</display-name>
+  </channel>
+  <channel id="a.e.ixp">
+    <display-name>A&amp;E-IXP</display-name>
+  </channel>
+  <channel id="abc">
+    <display-name>ABC</display-name>
+  </channel>
+  <channel id="adult.swin.ixp">
+    <display-name>ADULT SWIN-IXP</display-name>
+  </channel>
+  <channel id="agrotendencias">
+    <display-name>AGROTENDENCIAS</display-name>
+  </channel>
+  <channel id="amc.ixp">
+    <display-name>AMC-IXP</display-name>
+  </channel>
+  <channel id="animal.planet.ixp">
+    <display-name>ANIMAL PLANET-IXP</display-name>
+  </channel>
+  <channel id="antena.3">
+    <display-name>ANTENA 3</display-name>
+  </channel>
+  <channel id="asnet.ixp">
+    <display-name>ASNET-IXP</display-name>
+  </channel>
+  <channel id="axn.ixp">
+    <display-name>AXN-IXP</display-name>
+  </channel>
+  <channel id="az.clic.ixp">
+    <display-name>AZ CLIC-IXP</display-name>
+  </channel>
+  <channel id="az.mundo.ixp">
+    <display-name>AZ MUNDO-IXP</display-name>
+  </channel>
+  <channel id="azteca.7.ixp">
+    <display-name>AZTECA 7-IXP</display-name>
+  </channel>
+  <channel id="azteca.guatemala.ixp">
+    <display-name>AZTECA GUATEMALA-IXP</display-name>
+  </channel>
+  <channel id="azteca.honduras.ixp">
+    <display-name>AZTECA HONDURAS-IXP</display-name>
+  </channel>
+  <channel id="azteca.uno.ixp">
+    <display-name>AZTECA UNO-IXP</display-name>
+  </channel>
+  <channel id="animal.planet">
+    <display-name>Animal Planet</display-name>
+  </channel>
+  <channel id="atres.series">
+    <display-name>Atres Series</display-name>
+  </channel>
+  <channel id="baby.tv.ixp">
+    <display-name>BABY TV-IXP</display-name>
+  </channel>
+  <channel id="banda.max.ixp">
+    <display-name>BANDA MAX-IXP</display-name>
+  </channel>
+  <channel id="bitme.ixp">
+    <display-name>BITME-IXP</display-name>
+  </channel>
+  <channel id="bloonberg">
+    <display-name>BLOONBERG</display-name>
+  </channel>
+  <channel id="bundesliga.ixp">
+    <display-name>BUNDESLIGA-IXP</display-name>
+  </channel>
+  <channel id="baby.first">
+    <display-name>Baby First</display-name>
+  </channel>
+  <channel id="canal.10.hd">
+    <display-name>CANAL 10 HD</display-name>
+  </channel>
+  <channel id="canal.5.mx">
+    <display-name>CANAL 5 MX</display-name>
+  </channel>
+  <channel id="canal.5.ixp">
+    <display-name>CANAL 5-IXP</display-name>
+  </channel>
+  <channel id="canal.6.ixp">
+    <display-name>CANAL 6-IXP</display-name>
+  </channel>
+  <channel id="canal.7.cr.ixp">
+    <display-name>CANAL 7 CR-IXP</display-name>
+  </channel>
+  <channel id="canal.7.gua">
+    <display-name>CANAL 7 GUA</display-name>
+  </channel>
+  <channel id="canal.8.ixp">
+    <display-name>CANAL 8-IXP</display-name>
+  </channel>
+  <channel id="canal.antigua">
+    <display-name>CANAL ANTIGUA</display-name>
+  </channel>
+  <channel id="canal.de.las.estrellas.ixp">
+    <display-name>CANAL DE LAS ESTRELLAS-IXP</display-name>
+  </channel>
+  <channel id="canal.ten.ixp">
+    <display-name>CANAL TEN-IXP</display-name>
+  </channel>
+  <channel id="canal.vtv.ixp">
+    <display-name>CANAL VTV-IXP</display-name>
+  </channel>
+  <channel id="caracol.ixp">
+    <display-name>CARACOL-IXP</display-name>
+  </channel>
+  <channel id="cartoon.network.ixp">
+    <display-name>CARTOON NETWORK-IXP</display-name>
+  </channel>
+  <channel id="cartoonito.ixp">
+    <display-name>CARTOONITO-IXP</display-name>
+  </channel>
+  <channel id="ccitv">
+    <display-name>CCITV</display-name>
+  </channel>
+  <channel id="cholusat.sur">
+    <display-name>CHOLUSAT SUR</display-name>
+  </channel>
+  <channel id="chtv">
+    <display-name>CHTV</display-name>
+  </channel>
+  <channel id="cine.latino.ixp">
+    <display-name>CINE LATINO-IXP</display-name>
+  </channel>
+  <channel id="cine.mexicano.ixp">
+    <display-name>CINE MEXICANO-IXP</display-name>
+  </channel>
+  <channel id="cine.platino.ixp">
+    <display-name>CINE PLATINO-IXP</display-name>
+  </channel>
+  <channel id="cinecanal.ixp">
+    <display-name>CINECANAL-IXP</display-name>
+  </channel>
+  <channel id="cinemax.ixp">
+    <display-name>CINEMAX-IXP</display-name>
+  </channel>
+  <channel id="city.tv">
+    <display-name>CITY TV</display-name>
+  </channel>
+  <channel id="clan">
+    <display-name>CLAN</display-name>
+  </channel>
+  <channel id="claro.sport2.ixp">
+    <display-name>CLARO SPORT2-IXP</display-name>
+  </channel>
+  <channel id="cnbc">
+    <display-name>CNBC</display-name>
+  </channel>
+  <channel id="cnn.ixp">
+    <display-name>CNN-IXP</display-name>
+  </channel>
+  <channel id="comedy.central.ixp">
+    <display-name>COMEDY CENTRAL-IXP</display-name>
+  </channel>
+  <channel id="concert.channel.ixp">
+    <display-name>CONCERT CHANNEL-IXP</display-name>
+  </channel>
+  <channel id="congreso.hn.ixp">
+    <display-name>CONGRESO HN-IXP</display-name>
+  </channel>
+  <channel id="esa">
+    <display-name>ESA</display-name>
+  </channel>
+  <channel id="esa.2">
+    <display-name>ESA</display-name>
+  </channel>
+  <channel id="canal.10.hd.2">
+    <display-name>Canal 10 HD</display-name>
+  </channel>
+  <channel id="esa.3">
+    <display-name>ESA</display-name>
+  </channel>
+  <channel id="hon">
+    <display-name>HON</display-name>
+  </channel>
+  <channel id="esa.4">
+    <display-name>ESA</display-name>
+  </channel>
+  <channel id="nic">
+    <display-name>NIC</display-name>
+  </channel>
+  <channel id="gua">
+    <display-name>GUA</display-name>
+  </channel>
+  <channel id="canal.3.telesistemas.hnd">
+    <display-name>Canal 3 Telesistemas HND</display-name>
+  </channel>
+  <channel id="esa.5">
+    <display-name>ESA</display-name>
+  </channel>
+  <channel id="nic.2">
+    <display-name>NIC</display-name>
+  </channel>
+  <channel id="canal.4.hd.esa">
+    <display-name>Canal 4 HD ESA</display-name>
+  </channel>
+  <channel id="canal.5.el.lider">
+    <display-name>Canal 5 El Lider</display-name>
+  </channel>
+  <channel id="gua.2">
+    <display-name>GUA</display-name>
+  </channel>
+  <channel id="canal.7.hd.cr.a152">
+    <display-name>Canal 7 HD CR_a152</display-name>
+  </channel>
+  <channel id="gua.3">
+    <display-name>GUA</display-name>
+  </channel>
+  <channel id="canal.claro">
+    <display-name>Canal Claro</display-name>
+  </channel>
+  <channel id="canal.claro.hd">
+    <display-name>Canal Claro HD</display-name>
+  </channel>
+  <channel id="canal.de.las.estrellas.mexico">
+    <display-name>Canal de las Estrellas Mexico</display-name>
+  </channel>
+  <channel id="cartoon.network">
+    <display-name>Cartoon Network</display-name>
+  </channel>
+  <channel id="cinecanal">
+    <display-name>CineCanal</display-name>
+  </channel>
+  <channel id="cinemax">
+    <display-name>CineMax</display-name>
+  </channel>
+  <channel id="claro.cinema">
+    <display-name>Claro Cinema</display-name>
+  </channel>
+  <channel id="claro.sports.1.hd">
+    <display-name>Claro Sports 1 HD</display-name>
+  </channel>
+  <channel id="claro.sports.1.sd">
+    <display-name>Claro Sports 1 SD</display-name>
+  </channel>
+  <channel id="rd">
+    <display-name>RD</display-name>
+  </channel>
+  <channel id="d.peliculas.ixp">
+    <display-name>D PELICULAS-IXP</display-name>
+  </channel>
+  <channel id="deportes.tvc.ix">
+    <display-name>DEPORTES TVC IX</display-name>
+  </channel>
+  <channel id="dhe.ixp">
+    <display-name>DHE-IXP</display-name>
+  </channel>
+  <channel id="discovery.science">
+    <display-name>DISCOVERY  SCIENCE</display-name>
+  </channel>
+  <channel id="discovery.channel.ixp">
+    <display-name>DISCOVERY CHANNEL-IXP</display-name>
+  </channel>
+  <channel id="discovery.kids.ixp">
+    <display-name>DISCOVERY KIDS-IXP</display-name>
+  </channel>
+  <channel id="discovery.world.ixp">
+    <display-name>DISCOVERY WORLD-IXP</display-name>
+  </channel>
+  <channel id="disney.jr.ixp">
+    <display-name>DISNEY JR-IXP</display-name>
+  </channel>
+  <channel id="disney.ixp">
+    <display-name>DISNEY-IXP</display-name>
+  </channel>
+  <channel id="distrito.comedia">
+    <display-name>DISTRITO COMEDIA</display-name>
+  </channel>
+  <channel id="dreams.works.ixp">
+    <display-name>DREAMS WORKS-IXP</display-name>
+  </channel>
+  <channel id="discovery.channel">
+    <display-name>Discovery Channel</display-name>
+  </channel>
+  <channel id="discovery.kids">
+    <display-name>Discovery Kids</display-name>
+  </channel>
+  <channel id="discovery.science.2">
+    <display-name>Discovery Science</display-name>
+  </channel>
+  <channel id="disney.jr">
+    <display-name>Disney Jr</display-name>
+  </channel>
+  <channel id="e.ixp">
+    <display-name>E!-IXP</display-name>
+  </channel>
+  <channel id="ejtv">
+    <display-name>EJTV</display-name>
+  </channel>
+  <channel id="enlace.ixp">
+    <display-name>ENLACE-IXP</display-name>
+  </channel>
+  <channel id="espn.4.hd">
+    <display-name>ESPN  4 HD</display-name>
+  </channel>
+  <channel id="espn.1.ixp">
+    <display-name>ESPN 1 IXP</display-name>
+  </channel>
+  <channel id="espn.2.hd">
+    <display-name>ESPN 2 HD</display-name>
+  </channel>
+  <channel id="espn.2.ixp">
+    <display-name>ESPN 2 IXP</display-name>
+  </channel>
+  <channel id="espn.3">
+    <display-name>ESPN 3</display-name>
+  </channel>
+  <channel id="espn.3.ixp">
+    <display-name>ESPN 3-IXP</display-name>
+  </channel>
+  <channel id="espn.4.ixp">
+    <display-name>ESPN 4-IXP</display-name>
+  </channel>
+  <channel id="espn.5">
+    <display-name>ESPN 5</display-name>
+  </channel>
+  <channel id="espn.5.ixp">
+    <display-name>ESPN 5-IXP</display-name>
+  </channel>
+  <channel id="espn.6">
+    <display-name>ESPN 6</display-name>
+  </channel>
+  <channel id="espn.6.ixp">
+    <display-name>ESPN 6-IXP</display-name>
+  </channel>
+  <channel id="espn.hd">
+    <display-name>ESPN HD</display-name>
+  </channel>
+  <channel id="europa">
+    <display-name>EUROPA</display-name>
+  </channel>
+  <channel id="film.art.ixp">
+    <display-name>FILM &amp; ART-IXP</display-name>
+  </channel>
+  <channel id="food.network">
+    <display-name>FOOD NETWORK</display-name>
+  </channel>
+  <channel id="fox.news">
+    <display-name>FOX NEWS</display-name>
+  </channel>
+  <channel id="fox.sport">
+    <display-name>FOX SPORT</display-name>
+  </channel>
+  <channel id="fox.sport.2.ixp">
+    <display-name>FOX SPORT 2-IXP</display-name>
+  </channel>
+  <channel id="fox.sport.3.ixp">
+    <display-name>FOX SPORT 3-IXP</display-name>
+  </channel>
+  <channel id="france.24.ixp">
+    <display-name>FRANCE 24-IXP</display-name>
+  </channel>
+  <channel id="futv.cr.ixp">
+    <display-name>FUTV CR-IXP</display-name>
+  </channel>
+  <channel id="fx">
+    <display-name>FX</display-name>
+  </channel>
+  <channel id="fx.ixp">
+    <display-name>FX-IXP</display-name>
+  </channel>
+  <channel id="go.tv">
+    <display-name>GO TV</display-name>
+  </channel>
+  <channel id="golden.edge.ixp">
+    <display-name>GOLDEN EDGE-IXP</display-name>
+  </channel>
+  <channel id="golden.premier.2.ixp">
+    <display-name>GOLDEN PREMIER 2-IXP</display-name>
+  </channel>
+  <channel id="golden.premier.ixp">
+    <display-name>GOLDEN PREMIER-IXP</display-name>
+  </channel>
+  <channel id="golden.ixp">
+    <display-name>GOLDEN-IXP</display-name>
+  </channel>
+  <channel id="gourmet.ixp">
+    <display-name>GOURMET-IXP</display-name>
+  </channel>
+  <channel id="guatevision.ixp">
+    <display-name>GUATEVISION-IXP</display-name>
+  </channel>
+  <channel id="golf.channel">
+    <display-name>Golf Channel</display-name>
+  </channel>
+  <channel id="h.h.ixp">
+    <display-name>H&amp;H-IXP</display-name>
+  </channel>
+  <channel id="hbo.extreme.ixp">
+    <display-name>HBO EXTREME-IXP</display-name>
+  </channel>
+  <channel id="hbo.family.ixp">
+    <display-name>HBO FAMILY-IXP</display-name>
+  </channel>
+  <channel id="hbo.plus.ixp">
+    <display-name>HBO PLUS-IXP</display-name>
+  </channel>
+  <channel id="hbo.xtreme">
+    <display-name>HBO XTREME</display-name>
+  </channel>
+  <channel id="hbo.ixp">
+    <display-name>HBO-IXP</display-name>
+  </channel>
+  <channel id="hbo2.ixp">
+    <display-name>HBO2-IXP</display-name>
+  </channel>
+  <channel id="hch.ixp">
+    <display-name>HCH IXP</display-name>
+  </channel>
+  <channel id="hgtv">
+    <display-name>HGTV</display-name>
+  </channel>
+  <channel id="history.2.ixp">
+    <display-name>HISTORY 2-IXP</display-name>
+  </channel>
+  <channel id="history.ixp">
+    <display-name>HISTORY-IXP</display-name>
+  </channel>
+  <channel id="hola.tv.ixp">
+    <display-name>HOLA! TV-IXP</display-name>
+  </channel>
+  <channel id="hondured">
+    <display-name>HONDURED</display-name>
+  </channel>
+  <channel id="htv.ixp">
+    <display-name>HTV-IXP</display-name>
+  </channel>
+  <channel id="history.channel">
+    <display-name>History Channel</display-name>
+  </channel>
+  <channel id="home.garden.latino">
+    <display-name>Home Garden Latino</display-name>
+  </channel>
+  <channel id="id.channel.ixp">
+    <display-name>ID CHANNEL-IXP</display-name>
+  </channel>
+  <channel id="inti">
+    <display-name>INTI</display-name>
+  </channel>
+  <channel id="kbs">
+    <display-name>KBS</display-name>
+  </channel>
+  <channel id="la.liga">
+    <display-name>LA LIGA</display-name>
+  </channel>
+  <channel id="life.time.ixp">
+    <display-name>LIFE TIME-IXP</display-name>
+  </channel>
+  <channel id="maria.vision.ixp">
+    <display-name>MARIA VISION-IXP</display-name>
+  </channel>
+  <channel id="mas.chic.ixp">
+    <display-name>MAS CHIC-IXP</display-name>
+  </channel>
+  <channel id="mi.musica.romantica">
+    <display-name>MI MUSICA ROMANTICA</display-name>
+  </channel>
+  <channel id="milenio.hd">
+    <display-name>MILENIO HD</display-name>
+  </channel>
+  <channel id="mp">
+    <display-name>MP</display-name>
+  </channel>
+  <channel id="multicinema">
+    <display-name>Multicinema</display-name>
+  </channel>
+  <channel id="multimedios">
+    <display-name>Multimedios</display-name>
+  </channel>
+  <channel id="nat.geo.ixp">
+    <display-name>NAT GEO-IXP</display-name>
+  </channel>
+  <channel id="nbc">
+    <display-name>NBC</display-name>
+  </channel>
+  <channel id="nick.jr.ixp">
+    <display-name>NICK JR-IXP</display-name>
+  </channel>
+  <channel id="nickelodeon.ixp">
+    <display-name>NICKELODEON-IXP</display-name>
+  </channel>
+  <channel id="novelisma">
+    <display-name>NOVELISMA</display-name>
+  </channel>
+  <channel id="nuestra.tele.ncn">
+    <display-name>NUESTRA TELE NCN</display-name>
+  </channel>
+  <channel id="nat.geo.hd">
+    <display-name>Nat Geo HD</display-name>
+  </channel>
+  <channel id="nick.sim.hd">
+    <display-name>Nick SIM HD</display-name>
+  </channel>
+  <channel id="panico.ixp">
+    <display-name>PANICO-IXP</display-name>
+  </channel>
+  <channel id="paramount.ixp">
+    <display-name>PARAMOUNT-IXP</display-name>
+  </channel>
+  <channel id="pasiones.ixp">
+    <display-name>PASIONES-IXP</display-name>
+  </channel>
+  <channel id="picosa.ixp">
+    <display-name>PICOSA-IXP</display-name>
+  </channel>
+  <channel id="prueba.1">
+    <display-name>PRUEBA 1</display-name>
+  </channel>
+  <channel id="prueba.2">
+    <display-name>PRUEBA 2</display-name>
+  </channel>
+  <channel id="prueba.3">
+    <display-name>PRUEBA 3</display-name>
+  </channel>
+  <channel id="prueba.4">
+    <display-name>PRUEBA 4</display-name>
+  </channel>
+  <channel id="prueba.7">
+    <display-name>PRUEBA 7</display-name>
+  </channel>
+  <channel id="prueba.8">
+    <display-name>PRUEBA 8</display-name>
+  </channel>
+  <channel id="paramount">
+    <display-name>Paramount</display-name>
+  </channel>
+  <channel id="playboy.latino">
+    <display-name>PlayBoy Latino</display-name>
+  </channel>
+  <channel id="playboy">
+    <display-name>Playboy</display-name>
+  </channel>
+  <channel id="q.hubo.tv.ixp">
+    <display-name>Q HUBO TV-IXP</display-name>
+  </channel>
+  <channel id="rai.italia">
+    <display-name>RAI ITALIA</display-name>
+  </channel>
+  <channel id="gua.4">
+    <display-name>GUA</display-name>
+  </channel>
+  <channel id="rcn.novelas.ixp">
+    <display-name>RCN NOVELAS-IXP</display-name>
+  </channel>
+  <channel id="rd.2">
+    <display-name>RD</display-name>
+  </channel>
+  <channel id="rt">
+    <display-name>RT</display-name>
+  </channel>
+  <channel id="rt.noticias">
+    <display-name>RT NOTICIAS</display-name>
+  </channel>
+  <channel id="rural.ixp">
+    <display-name>RURAL-IXP</display-name>
+  </channel>
+  <channel id="semillitas.ixp">
+    <display-name>SEMILLITAS-IXP</display-name>
+  </channel>
+  <channel id="sony">
+    <display-name>SONY</display-name>
+  </channel>
+  <channel id="sony.hd">
+    <display-name>SONY HD</display-name>
+  </channel>
+  <channel id="sony.movie.ixp">
+    <display-name>SONY MOVIE-IXP</display-name>
+  </channel>
+  <channel id="sony.ixp">
+    <display-name>SONY-IXP</display-name>
+  </channel>
+  <channel id="space">
+    <display-name>SPACE</display-name>
+  </channel>
+  <channel id="space.ixp">
+    <display-name>SPACE-IXP</display-name>
+  </channel>
+  <channel id="spz.hch">
+    <display-name>SPZ HCH</display-name>
+  </channel>
+  <channel id="spz.telemundo.miami">
+    <display-name>SPZ TELEMUNDO MIAMI</display-name>
+  </channel>
+  <channel id="star.channel.hd">
+    <display-name>STAR CHANNEL HD</display-name>
+  </channel>
+  <channel id="star.channel.ixp">
+    <display-name>STAR CHANNEL-IXP</display-name>
+  </channel>
+  <channel id="star.tve.ixp">
+    <display-name>STAR TVE-IXP</display-name>
+  </channel>
+  <channel id="studio.universal.ixp">
+    <display-name>STUDIO UNIVERSAL-IXP</display-name>
+  </channel>
+  <channel id="sun">
+    <display-name>SUN</display-name>
+  </channel>
+  <channel id="suyapa.tv.ixp">
+    <display-name>SUYAPA TV-IXP</display-name>
+  </channel>
+  <channel id="sembrador">
+    <display-name>Sembrador</display-name>
+  </channel>
+  <channel id="sextream">
+    <display-name>SexTream</display-name>
+  </channel>
+  <channel id="tbn.enlace">
+    <display-name>TBN Enlace</display-name>
+  </channel>
+  <channel id="tcm.ixp">
+    <display-name>TCM-IXP</display-name>
+  </channel>
+  <channel id="td.2.hd.cr">
